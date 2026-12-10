@@ -1,0 +1,12 @@
+.container{
+  width: 1200px;
+margin: 0 auto;
+max-width: 90%;
+
+}
+
+.row{
+  display: flex;
+  justify-self: start;
+  
+}

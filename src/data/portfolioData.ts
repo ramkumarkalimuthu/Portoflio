@@ -6,14 +6,15 @@ import sunnysidepreview from '../images/sunnyside-preview.png';
 import loopstudiospreview from '../images/loopstudios-preview.png';
 import afresherpreview from '../images/afresher-preview.png';
 import hersheylandpreview from '../images/hersheylandpreview.png';
+import christmaspreview from '../images/christmas.png';
 export const personalInfo = {
   name: 'Ram Kumar',
-  role: 'Web Specialist & Digital Web Production',
+  role: 'Web Specialist',
   eyebrow: "HELLO, I'M",
   location: 'Chennai, India',
   email: 'ramkumar19121996@gmail.com',
   phone: '6381178710',
-  linkedin: 'linkedin.com/in/ram-kumar-86b096140',
+  linkedin: 'linkedin.com/in/ramkumar',
   linkedinUrl: 'https://linkedin.com/in/ram-kumar-86b096140',
   githubUrl: 'https://github.com/ramkumarkalimuthu',
   bio: 'I build responsive, accessible and brand-focused digital experiences for enterprise marketing teams.',
@@ -86,7 +87,7 @@ export const websiteProjects: Project[] = [
     category: 'Frontend',
     description: 'A modern multi-page finance website featuring responsive layouts, professional UI design, structured navigation, and interactive elements for a seamless user experience.',
     tags: ['HTML5', 'CSS3', 'JavaScript','Bootstrap4', 'Responsive'],
-    liveUrl: 'https://financewebpage.netlify.app',
+    liveUrl: 'https://ramkumarkalimuthu.github.io/finace_template/',
     githubUrl: 'https://github.com/ramkumarkalimuthu/finace_template',
     mockupType: 'Finance Webpage',
     imageUrl: financewebpagepreview
@@ -98,7 +99,7 @@ export const websiteProjects: Project[] = [
     category: 'Frontend',
     description: 'A modern multi-page mens fashion e-commerce website featuring product-focused layouts, category navigation, responsive design, and interactive UI elements for a smooth and engaging shopping experience.',
     tags: ['HTML5', 'CSS3', 'JavaScript','Bootstrap4', 'E-commerce'],
-    liveUrl: 'https://menshops.netlify.app',
+    liveUrl: 'https://ramkumarkalimuthu.github.io/menshoptemplate/',
     githubUrl: 'https://github.com/ramkumarkalimuthu/menshoptemplate',
     mockupType: 'Mens Shop',
     imageUrl: mensshoppreview
@@ -150,6 +151,17 @@ export const emailTemplates: EmailTemplate[] = [
     liveUrl: 'https://ramkumarkalimuthu.github.io/email-template/Hersheyland/',
     imageUrl: hersheylandpreview,
     githubUrl: 'https://github.com/ramkumarkalimuthu/email-template/tree/main/Hersheyland'
+  },
+
+  {
+    id: 'template-03',
+    number: '3',
+    title: 'Christmas – Festive HTML Email Newsletter',
+    category: 'Email Template',
+    description: 'A festive, responsive Christmas-themed email newsletter featuring a Santa Claus event announcement, holiday promotions, gingerbread decorating workshops, event details, and engaging call-to-action buttons. Designed with a cheerful holiday layout using HTML and CSS.',       
+    liveUrl: 'https://ramkumarkalimuthu.github.io/email-template/Christmas/',
+    imageUrl: christmaspreview,
+    githubUrl: 'https://github.com/ramkumarkalimuthu/email-template/tree/main/Christmas'
   },
   
 ];

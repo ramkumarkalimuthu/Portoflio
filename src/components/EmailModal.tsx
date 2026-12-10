@@ -87,13 +87,26 @@ export const EmailModal: React.FC<EmailModalProps> = ({ template, onClose }) => 
         </div>
 
         {/* Modal Body */}
-        <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-slate-950 flex justify-center">
-          <div className={`min-w-0 max-w-full overflow-hidden transition-all duration-300 ${device === 'mobile' ? 'w-[min(360px,calc(100vw-2rem))] border-4 border-slate-700 rounded-3xl p-1 bg-slate-900' : 'w-full max-w-190'}`}>
+        <div className="flex-1 overflow-y-auto p-4 sm:p-6 bg-slate-950 flex justify-center gap-6">
+          <div className={`min-w-0 max-w-full overflow-hidden transition-all duration-300 ${device === 'mobile' ? 'w-[min(360px,calc(100vw-2rem))] border-4 border-slate-700 rounded-3xl p-1 bg-slate-900' : 'w-full max-w-190'}`}
+           onMouseEnter={(event) => {
+              const image = event.currentTarget.querySelector('img');
+              if (image) {
+                const maxOffset = Math.max(0, image.offsetHeight - event.currentTarget.clientHeight + 16);
+                image.style.transform = `translateY(-${maxOffset}px)`;
+              }
+            }}
+            onMouseLeave={(event) => {
+              const image = event.currentTarget.querySelector('img');
+              if (image) image.style.transform = 'translateY(0)';
+            }}
+          
+          >
             {previewMode === 'screenshot' && template.imageUrl ? (
               <img
                 src={template.imageUrl}
                 alt={`${template.title} screenshot preview`}
-                className="block w-full h-auto rounded-xl shadow-xl"
+                className="block w-full h-auto rounded-xl shadow-xl transition-transform duration-[1800ms] ease-in-out"
               />
             ) : template.liveUrl ? (
               <iframe
@@ -102,12 +115,9 @@ export const EmailModal: React.FC<EmailModalProps> = ({ template, onClose }) => 
                 sandbox="allow-scripts allow-same-origin"
                 className={`block w-full ${device === 'mobile' ? 'h-[min(660px,calc(100vh-12rem))]' : 'h-[min(760px,calc(100vh-10rem))]'} bg-white rounded-xl border-0 shadow-xl`}
               />
-            ) : (
-              <div className="flex h-64 items-center justify-center rounded-xl bg-white text-slate-600">
-                No live preview is available for this template.
-              </div>
-            )}
+            ) : null}
           </div>
+          
         </div>
       </div>
     </div>
