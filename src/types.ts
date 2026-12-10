@@ -7,7 +7,7 @@ export interface Project {
   tags: string[];
   liveUrl: string;
   githubUrl: string;
-  mockupType: 'Local Storage Script' | 'Finance Webpage' | 'Mens Shop' | 'webapp' | 'countries';
+  mockupType: 'Local Storage Script' | 'Finance Webpage' | 'Mens Shop' | 'webapp' | 'countries' |'Landing Page';
   imageUrl?: string;
 }
 

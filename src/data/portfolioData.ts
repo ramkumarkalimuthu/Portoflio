@@ -7,13 +7,16 @@ import loopstudiospreview from '../images/loopstudios-preview.png';
 import afresherpreview from '../images/afresher-preview.png';
 import hersheylandpreview from '../images/hersheylandpreview.png';
 import christmaspreview from '../images/christmas.png';
+import barclayspreview from '../images/barclays-landing.png';
+import barclaysnewsletterpreview from '../images/barclays_newsletter.png';
+
 export const personalInfo = {
   name: 'Ram Kumar',
   role: 'Web Specialist',
   eyebrow: "HELLO, I'M",
   location: 'Chennai, India',
   email: 'ramkumar19121996@gmail.com',
-  phone: '6381178710',
+  phone: '+91-6381178710',
   linkedin: 'linkedin.com/in/ramkumar',
   linkedinUrl: 'https://linkedin.com/in/ram-kumar-86b096140',
   githubUrl: 'https://github.com/ramkumarkalimuthu',
@@ -111,9 +114,9 @@ export const websiteProjects: Project[] = [
     category: 'Frontend',
     description: 'A modern, visually engaging landing page for a creative digital agency, featuring a clean layout, bold typography, responsive sections, and carefully structured content to create a polished user experience across desktop and mobile devices.',
     tags: ['HTML', 'CSS', 'Javascript'],
-    liveUrl: 'https://frontendprojectslist.netlify.app/sunnyside/',
+    liveUrl: 'https://ramkumarkalimuthu.github.io/frontend-project/sunnyside/',
     githubUrl: 'https://github.com/ramkumarkalimuthu/frontend-project/tree/main/sunnyside',
-    mockupType: 'webapp',
+    mockupType: 'Landing Page',
     imageUrl: sunnysidepreview
   },
   {
@@ -123,10 +126,22 @@ export const websiteProjects: Project[] = [
     category: 'Frontend',
     description: 'A modern VR-focused landing page showcasing immersive digital experiences through bold typography, responsive layouts, interactive navigation, and a visually engaging creations gallery. The design emphasizes strong visual hierarchy and a seamless experience across desktop and mobile devices.',
     tags: ['JavaScript', 'HTML5', 'CSS3'],
-    liveUrl: 'https://frontendprojectslist.netlify.app/loopstudios/',
+    liveUrl: 'https://ramkumarkalimuthu.github.io/frontend-project/loopstudios/',
     githubUrl: 'https://github.com/ramkumarkalimuthu/frontend-project/tree/main/loopstudios',
-    mockupType: 'countries',
+    mockupType: 'Landing Page',
     imageUrl: loopstudiospreview
+  },
+  {
+    id: 'Barclays Landing Page',
+    number: '6',
+    title: 'Barclays Landing Page',
+    category: 'Frontend',
+    description: 'A modern VR-focused landing page showcasing immersive digital experiences through bold typography, responsive layouts, interactive navigation, and a visually engaging creations gallery. The design emphasizes strong visual hierarchy and a seamless experience across desktop and mobile devices.',
+    tags: ['JavaScript', 'HTML5', 'CSS3'],
+    liveUrl: 'https://ramkumarkalimuthu.github.io/barclays-landing/',
+    githubUrl: 'https://github.com/ramkumarkalimuthu/barclays-landing',
+    mockupType: 'Landing Page',
+    imageUrl: barclayspreview
   }
 ];
 
@@ -162,6 +177,16 @@ export const emailTemplates: EmailTemplate[] = [
     liveUrl: 'https://ramkumarkalimuthu.github.io/email-template/Christmas/',
     imageUrl: christmaspreview,
     githubUrl: 'https://github.com/ramkumarkalimuthu/email-template/tree/main/Christmas'
+  },
+  {
+    id: 'template-04',
+    number: '4',
+    title: 'Barclays – Corporate Banking Newsletter',
+    category: 'Email Template',
+    description: 'A professional, responsive corporate banking email newsletter highlighting business banking solutions, trade finance, corporate lending, treasury services, and quarterly updates. Designed with a clean, modern layout, engaging CTAs, and brand-focused styling using HTML and CSS.',       
+    liveUrl: 'https://ramkumarkalimuthu.github.io/barclays-landing/newsletter/',
+    imageUrl: barclaysnewsletterpreview,
+    githubUrl: 'https://github.com/ramkumarkalimuthu/barclays-landing/tree/main/newsletter'
   },
   
 ];
