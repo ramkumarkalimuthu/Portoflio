@@ -6,7 +6,7 @@ import sunnysidepreview from '../images/sunnyside-preview.png';
 import loopstudiospreview from '../images/loopstudios-preview.png';
 import afresherpreview from '../images/afresher-preview.png';
 import hersheylandpreview from '../images/hersheylandpreview.png';
-import christmaspreview from '../images/christmas.png';
+import christmaspreview from '../images/Christmas.png';
 import barclayspreview from '../images/barclays-landing.png';
 import barclaysnewsletterpreview from '../images/barclays_newsletter.png';
 
@@ -14,7 +14,7 @@ export const personalInfo = {
   name: 'Ram Kumar',
   role: 'Web Specialist',
   eyebrow: "HELLO, I'M",
-  location: 'Chennai, India',
+  location: 'Madurai, India',
   email: 'ramkumar19121996@gmail.com',
   phone: '+91-6381178710',
   linkedin: 'linkedin.com/in/ramkumar',
