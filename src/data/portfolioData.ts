@@ -5,6 +5,7 @@ import mensshoppreview from '../images/mensshop-preview.png';
 import sunnysidepreview from '../images/sunnyside-preview.png';
 import loopstudiospreview from '../images/loopstudios-preview.png';
 import afresherpreview from '../images/afresher-preview.png';
+import hersheylandpreview from '../images/hersheylandpreview.png';
 export const personalInfo = {
   name: 'Ram Kumar',
   role: 'Web Specialist & Digital Web Production',
@@ -135,9 +136,20 @@ export const emailTemplates: EmailTemplate[] = [
     title: 'A Fresher — Email Template',
     category: 'Email Template',
     description: 'A professionally designed responsive HTML email template created for a fresher-focused campaign, featuring a clean visual hierarchy, structured content sections, prominent call-to-action elements, and email-client-friendly layouts.',       
-    liveUrl: 'https://templateemails.netlify.app/a-fresher-website/',
+    liveUrl: 'https://ramkumarkalimuthu.github.io/email-template/a-fresher-website/',
     imageUrl: afresherpreview,
-    githubUrl: 'https://github.com/ramkumarkalimuthu/frontend-project/tree/main/loopstudios'
+    githubUrl: 'https://github.com/ramkumarkalimuthu/email-template/tree/main/a-fresher-website'
+  },
+
+  {
+    id: 'template-02',
+    number: '2',
+    title: 'Hersheyland',
+    category: 'Email Template',
+    description: 'A responsive, visually engaging promotional email newsletter designed for Hersheyland, featuring S’mores quiz results, delicious dessert recipes, seasonal tailgate promotions, and social media links. Built using HTML and CSS with a brand-focused email layout.',       
+    liveUrl: 'https://ramkumarkalimuthu.github.io/email-template/Hersheyland/',
+    imageUrl: hersheylandpreview,
+    githubUrl: 'https://github.com/ramkumarkalimuthu/email-template/tree/main/Hersheyland'
   },
   
 ];
